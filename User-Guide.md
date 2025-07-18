@@ -83,6 +83,19 @@ Select the game data folder.
 
 <img width="229"  alt="building-manual-cache2" src="https://github.com/user-attachments/assets/09bfc403-bd2f-46cd-8cb1-1433c2e5e6cc" />
 
+After chose the game data folder, create a new folder under 'UABS_Cache' (by you) and select it. I recommend you to name the folder like so: [GAME]-[VERSION]. For example, if you game is called "OWL" and version is "2.11.0.2", do:
+
+<img width="742" alt="building-manual-cache3" src="https://github.com/user-attachments/assets/67f7d0cf-ab87-4cd7-a208-1da72e968add" />
+
+Go to 'Build New Cache' panel again and you shall see a new entry that has background color of gray. This mean that UABS is still processing the game data folder.
+
+<img width="231" height="185" alt="building-manual-cache4" src="https://github.com/user-attachments/assets/cc223746-f1a2-445a-bd7d-41cdf112cfbb" />
+
+After UABS is done, the background color should turn white, as shown in this image:
+
+<img width="232" height="185" alt="building-manual-cache5" src="https://github.com/user-attachments/assets/832475cb-b8f9-42af-bb5c-6f8a8f160f3f" />
+
+🎉 Now you have your very first manual cache! This is going to be necessary for many features provided by UABS.
 
 <br>
 
