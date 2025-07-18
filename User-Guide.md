@@ -4,13 +4,15 @@ Tutorial version [v1.0.3-Beta](https://github.com/Kolyn090/UABS/releases/tag/v1.
 
 Welcome to the **UABS User Guide**. This guide walks you through how to use the tool—from launching it for the first time to performing advanced tasks.
 
+❗Modding can be complex, which is why the design of UABS might not feel intuitive at first. Please read this User Guide carefully to understand what the tool can and cannot do.
+
 ---
 
 ## 🧭 Table of Contents
 
 1. [Getting Started](#getting-started)
 2. [User Interface Overview](#user-interface-overview)
-3. [Opening a Bundle](#opening-a-bundle)
+3. [Opening a Bundle File](#opening-a-bundle-file)
 4. [Searching for Assets](#searching-for-assets)
 5. [Viewing and Exporting Files](#viewing-and-exporting-files)
 6. [Asset Memo](#asset-memo)
@@ -42,7 +44,7 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 | Cache (manual cache) | - 🗃️Build New Cache: click button 'Build New Cache' to build a new cache. Select the game data folder, such as StreamingAssets(PC), split_UnityDataAssetPack(Android). After that, create a new folder under UABS_Cache (by you) and select it. Wait for the process to complete (the entry in scrollview will turn from gray to white). <br>- 🗑️Remove Cache: click the 'X' button to remove an existing cache. |
 | Back | - ↩️To go back: click this button to go back. If you are in a bundle, it will go back to its folder. If you are in a folder, it will go to its parent folder. If you are in dependency / search view, it will go to the last view. |
 
-## 📂 Opening a Bundle
+## 📂 Opening a Bundle File
 In the toolbar, hover over 'File' option and select 'Open File'.
 
 <img width="700" alt="opening-a-bundle1" src="https://github.com/user-attachments/assets/e2a67849-bfc9-431a-a757-d8ecbe7258a4" />
