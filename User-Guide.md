@@ -15,7 +15,7 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 3. [Opening a Bundle File](#opening-a-bundle-file)
 4. [Building Manual Cache](#building-manual-cache)
 5. [Searching for Bundles](#searching-for-bundles)
-6. [Viewing and Exporting Files](#viewing-and-exporting-files)
+6. [Viewing and Exporting](#viewing-and-exporting)
 7. [Asset Memo](#asset-memo)
 8. [Dependency Navigation](#dependency-navigation)
 9. [Troubleshooting](#troubleshooting)
@@ -121,11 +121,44 @@ If any match result is found, it will display them.
 
 <br>
 
-## 🖼️ Viewing and Exporting Files
+<a name="viewing-and-exporting"></a>
+## 🖼️ Viewing and Exporting Assets
+
+**Currently, UABS only supports viewing and exporting Sprite & Texture2D assets.**
+
+To view the file, click on the asset entry. The display panel will show the asset if it's supported by UABS. You can zoom and pan images.
+
+<img width="700" alt="viewing-and-exporting1" src="https://github.com/user-attachments/assets/9906ca37-45ff-4254-afac-a2855728dc3b" />
+
+To export assets, go to 'Export' -> 'Export all assets'. Select a place to save.
+
+<img width="700" alt="viewing-and-exporting2" src="https://github.com/user-attachments/assets/99a230cb-e7d2-47a0-881b-e9b24ee29ab8" />
+
+After you open the export folder, you should see folders like the following.
+
+<img width="322" height="143" alt="viewing-and-exporting3" src="https://github.com/user-attachments/assets/bfa9fc0d-d849-47bc-9d9c-a486e392f059" />
 
 <br>
 
-## 🏷️ Tagging and Annotating
+<a name="asset-memo"></a>
+## 🏷️ Asset Memo
+
+You can use the memo feature for quick navigation, annotation, or project organization. But first of all, you need to enable it. To do that, go to 'Memo' -> 'Select Memo Cache' -> Select a cache for storing memo. You should also expect the cache entry to turn white after you click it.
+
+<img width="700" alt="asset-memo1" src="https://github.com/user-attachments/assets/2f4cfd42-c8d1-4e80-9d69-43346f51404e" />
+
+The memo field should become available after you do that. (Notice currently only Sprite & Texture2D assets work, for other kinds of assets the field should still be disabled)
+
+<img width="321" height="187" alt="asset-memo2" src="https://github.com/user-attachments/assets/b5f92292-74a1-47dd-9a84-6b36cd3263e6" />
+
+You can type in memo field like so:
+
+<img width="321" height="194" alt="asset-memo3" src="https://github.com/user-attachments/assets/af74bba2-6bec-4997-a44e-05c7fdb8aade" />
+
+🎉 Now there is your first memo in UABS!
+
+Let's apply search again but with memo this time. This time, go to 'Search' -> 'By Memo'. Select the cache. Enter your search keyword to find the assets you memo. You don't need to search exactly. For example, if your memo was "
+Harry Potter and the Chamber of Secrets", searching "Harry Potter" will match them just fine.
 
 <br>
 
