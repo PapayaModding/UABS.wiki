@@ -10,17 +10,18 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 
 ## 🧭 Table of Contents
 
-1. [Getting Started](User-Guide#getting-started)
-2. [User Interface Overview](User-Guide#user-interface-overview)
-3. [Opening a Bundle File](User-Guide#opening-a-bundle-file)
-4. [Searching for Assets](User-Guide#searching-for-assets)
-5. [Viewing and Exporting Files](User-Guide#viewing-and-exporting-files)
-6. [Asset Memo](User-Guide#asset-memo)
-7. [Dependency Navigation](User-Guide#dependency-navigation)
-8. [Troubleshooting](User-Guide#troubleshooting)
+1. [Getting Started](#getting-started)
+2. [User Interface Overview](#user-interface-overview)
+3. [Opening a Bundle File](#opening-a-bundle-file)
+4. [Searching for Assets](#searching-for-assets)
+5. [Viewing and Exporting Files](#viewing-and-exporting-files)
+6. [Asset Memo](#asset-memo)
+7. [Dependency Navigation](#dependency-navigation)
+8. [Troubleshooting](#troubleshooting)
 
 <br>
 
+<a name="getting-started"></a>
 ## 🟢 Getting Started
 
 1. Download the latest release from the [Releases](https://github.com/Kolyn090/UABS/releases) page.
@@ -32,6 +33,7 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 
 <br>
 
+<a name="user-interface-overview"></a>
 ## 🖥️ User Interface Overview
 
 | Option | Note |
@@ -47,6 +49,7 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 
 <br>
 
+<a name="opening-a-bundle-file"></a>
 ## 📂 Opening a Bundle File
 In the toolbar, hover over 'File' option and select 'Open File'.
 
