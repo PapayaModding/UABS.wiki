@@ -1,0 +1,37 @@
+# 🧰 Welcome to the UABS Wiki
+
+> **UABS** is a modding support tool designed to help you search, browse, and manage Unity asset files more efficiently.
+
+
+
+## 📖 Overview
+
+This wiki serves as the documentation hub for UABS. Here you’ll find everything you need to understand, use, and contribute to the project.
+
+
+
+## 🔗 Quick Links
+
+
+
+## 🚧 Project Status
+
+UABS is currently in active development.  
+Some features may be incomplete or experimental.  
+Check out the [Releases](https://github.com/Kolyn090/UABS/releases) page for the latest builds.
+
+
+
+## 🙋 Need Help?
+
+If you run into issues or have questions:
+- Open an [Issue](https://github.com/Kolyn090/UABS/issues)
+- PM me on [Bilibili](https://space.bilibili.com/31525265)
+
+
+
+## 📜 License & Credits
+
+This project is open-source. 
+If you redistribute or modify this tool, please credit the author or link back to the repository.  
+Thanks for your support!
