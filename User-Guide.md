@@ -10,16 +10,16 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 
 ## 🧭 Table of Contents
 
-1. [Getting Started](#getting-started)
-2. [User Interface Overview](#user-interface-overview)
-3. [Opening a Bundle File](#opening-a-bundle-file)
-4. [Searching for Assets](#searching-for-assets)
-5. [Viewing and Exporting Files](#viewing-and-exporting-files)
-6. [Asset Memo](#asset-memo)
-7. [Dependency Navigation](#dependency-navigation)
-8. [Troubleshooting](#troubleshooting)
+1. [Getting Started](User-Guide#getting-started)
+2. [User Interface Overview](User-Guide#user-interface-overview)
+3. [Opening a Bundle File](User-Guide#opening-a-bundle-file)
+4. [Searching for Assets](User-Guide#searching-for-assets)
+5. [Viewing and Exporting Files](User-Guide#viewing-and-exporting-files)
+6. [Asset Memo](User-Guide#asset-memo)
+7. [Dependency Navigation](User-Guide#dependency-navigation)
+8. [Troubleshooting](User-Guide#troubleshooting)
 
-
+<br>
 
 ## 🟢 Getting Started
 
@@ -30,6 +30,7 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 
 > 💡 **Special Note:** UABS works best with Unity 2021.3.33f1 bundles.
 
+<br>
 
 ## 🖥️ User Interface Overview
 
@@ -43,6 +44,8 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 | Memo | - 📂Select Memo Cache: specify a manual cache for memo storage. <br>- 🧬Inherit Memo: transfer memo from older game versions to a newer version. It has three modes: <br>&nbsp;&nbsp;&nbsp;&nbsp;* Safe: do not transfer memo if the memo field in the current version is non-empty. <br>&nbsp;&nbsp;&nbsp;&nbsp;* Overwrite: transfer all memo from the older version if its memos field is non-empty. <br>&nbsp;&nbsp;&nbsp;&nbsp;* Force: transfer all memos whenever there is a match. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚠️ you will need to build a manual cache first before using this feature.|
 | Cache (manual cache) | - 🗃️Build New Cache: click button 'Build New Cache' to build a new cache. Select the game data folder, such as StreamingAssets(PC), split_UnityDataAssetPack(Android). After that, create a new folder under UABS_Cache (by you) and select it. Wait for the process to complete (the entry in scrollview will turn from gray to white). <br>- 🗑️Remove Cache: click the 'X' button to remove an existing cache. |
 | Back | - ↩️To go back: click this button to go back. If you are in a bundle, it will go back to its folder. If you are in a folder, it will go to its parent folder. If you are in dependency / search view, it will go to the last view. |
+
+<br>
 
 ## 📂 Opening a Bundle File
 In the toolbar, hover over 'File' option and select 'Open File'.
@@ -60,26 +63,27 @@ There you go!
 
 > ⚠️ **Special Notice:** Large files may take time to load due to current I/O limitations.
 
+<br>
 
 ## 🔍 Searching for Assets
 
-
+<br>
 
 ## 🖼️ Viewing and Exporting Files
 
-
+<br>
 
 ## 🏷️ Tagging and Annotating
 
-
+<br>
 
 ## 🔗 Dependency Navigation
 
-
+<br>
 
 ## 🧯 Troubleshooting
 
-
+<br>
 
 ## 🙏 Thanks for using UABS!
 
