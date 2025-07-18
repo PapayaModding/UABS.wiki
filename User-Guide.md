@@ -13,11 +13,12 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 1. [Getting Started](#getting-started)
 2. [User Interface Overview](#user-interface-overview)
 3. [Opening a Bundle File](#opening-a-bundle-file)
-4. [Searching for Assets](#searching-for-assets)
-5. [Viewing and Exporting Files](#viewing-and-exporting-files)
-6. [Asset Memo](#asset-memo)
-7. [Dependency Navigation](#dependency-navigation)
-8. [Troubleshooting](#troubleshooting)
+4. [Building Manual Cache](#building-manual-cache)
+5. [Searching for Bundles](#searching-for-bundles)
+6. [Viewing and Exporting Files](#viewing-and-exporting-files)
+7. [Asset Memo](#asset-memo)
+8. [Dependency Navigation](#dependency-navigation)
+9. [Troubleshooting](#troubleshooting)
 
 <br>
 
@@ -68,7 +69,27 @@ There you go!
 
 <br>
 
-## 🔍 Searching for Assets
+<a name="building-manual-cache"></a>
+## 🗃️ Building Manual Cache
+Select 'Cache' -> 'Build New Cache' -> 'Build New Cache'.
+
+<img width="700" alt="building-manual-cache1" src="https://github.com/user-attachments/assets/ebfbe508-5a24-45fc-b5ea-c45064e4b3c4" />
+
+Select the game data folder. 
+
+> If it's a Windows Steam game, the directory is usually '~/steamapps/common/[GAME]/[GAME]_Data/StreamingAssts/aa/StandaloneWindows64'. 
+
+> For Android APK, it's '~/split_UnityDataAssetPack/assets/aa/Android'.
+
+<img width="229"  alt="building-manual-cache2" src="https://github.com/user-attachments/assets/09bfc403-bd2f-46cd-8cb1-1433c2e5e6cc" />
+
+
+<br>
+
+<a name="searching-for-bundles"></a>
+## 🔍 Searching for Bundles
+
+
 
 <br>
 
