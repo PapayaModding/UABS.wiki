@@ -14,7 +14,7 @@ This wiki serves as the documentation hub for UABS. Here you’ll find everythin
 
 
 ## 🔗 Quick Links
-
+- [User Guide](https://github.com/Kolyn090/UABS/wiki/User-Guide)
 
 
 ## 🚧 Project Status
