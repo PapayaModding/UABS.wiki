@@ -176,11 +176,16 @@ It will automatically search all dependency bundles for you. Here are the depend
 
 <br>
 
+<a name="troubleshooting"></a>
 ## 🧯 Troubleshooting
+
+UABS is not well tested, encountering problems is normal. If you did, please go to C:\Users\[YOUR USER NAME]\AppData\LocalLow\DefaultCompany\UABS and find Player.txt. Open an issue and send that to me. Tell me how to replicate the situation so that I can investigate. 
 
 <br>
 
 ## 🙏 Thanks for using UABS!
+
+If you like this project, please consider giving my repo a ⭐!
 
 Feel free to explore the other wiki pages for more details.
 
