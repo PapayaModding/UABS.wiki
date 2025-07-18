@@ -1,1 +1,76 @@
-TBD.
+Tutorial version [v1.0.3-Beta](https://github.com/Kolyn090/UABS/releases/tag/v1.0.3-beta).
+
+# 📘 User Guide
+
+Welcome to the **UABS User Guide**. This guide walks you through how to use the tool—from launching it for the first time to performing advanced tasks.
+
+---
+
+## 🧭 Table of Contents
+
+1. [Getting Started](#getting-started)
+2. [User Interface Overview](#user-interface-overview)
+3. [Opening a Bundle](#opening-a-bundle)
+4. [Searching for Assets](#searching-for-assets)
+5. [Viewing and Exporting Files](#viewing-and-exporting-files)
+6. [Asset Memo](#asset-memo)
+7. [Dependency Navigation](#dependency-navigation)
+8. [Troubleshooting](#troubleshooting)
+
+
+
+## 🟢 Getting Started
+
+1. Download the latest release from the [Releases](https://github.com/Kolyn090/UABS/releases) page.
+2. Launch the standalone `.exe` or open the Unity project if you're using the dev version.
+<img width="700" alt="getting-started1" src="https://github.com/user-attachments/assets/7f216209-d70f-4537-905f-6f942ab395de" />
+
+
+> 💡 **Special Note:** UABS works best with Unity 2021.3.33f1 bundles.
+
+
+## 🖥️ User Interface Overview
+
+| Option | Note |
+| --- | --- |
+| File | - Open File: open a file in UABS (only ".bundle", ".ab", ".assets" files are included) <br>- Open Folder: open a folder and search for files described above. |
+| Export | - Export All: export all assets in a bundle. (currently only support images)<br>- Export Selected: export all selected assets in a bundle. (currently only support images)<br>- Export Filtered: export all filtered assets in a bundle. (currently only support images) <br>⚠️ only works in a Bundle. |
+| Search | - By Keywords: find all bundles that contain any of the keywords in their names, or if any of their assets contain any of the keywords in their names. The keywords are separated by a comma. For example: hero,weapon,skill. If you specify exclude keywords and a match includes any of the exclude keywords, it won't be included in the final result. <br>- By Image: use a Sprite / Texture2D to search the Bundle(s). The actual comparison is done with name, not pixels. <br>- By Memo: very similar to 'By Keywords' but instead of name it searches asset memo. <br>⚠️ you will need to build a manual cache first before using this feature.|
+| Dependency | - Search Bundle's dependencies: the dependency bundles will be displayed as a folder view. <br>⚠️ you will need to build a manual cache first before using this feature. <br>⚠️ only works in a Bundle. |
+| Filter | - Filter assets in a bundle by asset type (AssetClassID). <br>⚠️ only works in a Bundle. |
+| Memo | - Select Memo Cache: specify a manual cache for memo storage. <br>- Inherit Memo: transfer memo from older game versions to a newer version. It has three modes: <br>&nbsp;&nbsp;&nbsp;&nbsp;* Safe: do not transfer memo if the memo field in the current version is non-empty. <br>&nbsp;&nbsp;&nbsp;&nbsp;* Overwrite: transfer all memo from the older version if its memos field is non-empty. <br>&nbsp;&nbsp;&nbsp;&nbsp;* Force: transfer all memos whenever there is a match. <br>⚠️ you will need to build a manual cache first before using this feature.|
+| Cache | - Build New Cache: click button 'Build New Cache' to build a new cache. Select the game data folder, such as StreamingAssets(PC), split_UnityDataAssetPack(Android). After that, create a new folder under UABS_Cache (by you) and select it. Wait for the process to complete (the entry in scrollview will turn from gray to white). <br>- Remove Cache: click the 'X' button to remove an existing cache. |
+| Back | - To go back: click this button to go back. If you are in a bundle, it will go back to its folder. If you are in a folder, it will go to its parent folder. If you are in dependency / search view, it will go to the last view. |
+
+## 📂 Opening a Bundle
+
+
+
+> ⚠️ **Special Notice:** Large files may take time to load due to current I/O limitations.
+
+
+## 🔍 Searching for Assets
+
+
+
+## 🖼️ Viewing and Exporting Files
+
+
+
+## 🏷️ Tagging and Annotating
+
+
+
+## 🔗 Dependency Navigation
+
+
+
+## 🧯 Troubleshooting
+
+
+
+## 🙏 Thanks for using UABS!
+
+Feel free to explore the other wiki pages for more details.
+
+
