@@ -162,7 +162,17 @@ Harry Potter and the Chamber of Secrets", searching "Harry Potter" will match th
 
 <br>
 
+<a name="dependency-navigation"></a>
 ## 🔗 Dependency Navigation
+
+UABS treats dependency differently from other tools. You can actually navigate to a dependency bundle and find its dependency from there! It's very easy to do in UABS. Go to 'Depend' -> Select a cache entry in the scrollview.
+
+<img width="700" alt="dependency-navigation1" src="https://github.com/user-attachments/assets/a81dc627-fa85-49f3-85b8-b78e49c2f159" />
+
+It will automatically search all dependency bundles for you. Here are the dependencies for my current bundle.
+
+<img width="700" alt="dependency-navigation2" src="https://github.com/user-attachments/assets/5e32538c-09fd-43b9-a81d-67559d57de62" />
+
 
 <br>
 
