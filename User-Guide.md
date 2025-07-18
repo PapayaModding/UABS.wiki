@@ -10,7 +10,7 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 
 ## 🧭 Table of Contents
 
-1. [Getting Started](./User-Guide.md#getting-started)
+1. [Getting Started](#getting-started)
 2. [User Interface Overview](#user-interface-overview)
 3. [Opening a Bundle File](#opening-a-bundle-file)
 4. [Searching for Assets](#searching-for-assets)
