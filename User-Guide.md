@@ -102,6 +102,21 @@ After UABS is done, the background color should turn white, as shown in this ima
 <a name="searching-for-bundles"></a>
 ## 🔍 Searching for Bundles
 
+You can search bundles in UABS. For example, by keywords. Go to 'Search' -> 'By Keywords' -> Select a cache in the scrollview.
+
+<img width="700" alt="searching-for-bundles1" src="https://github.com/user-attachments/assets/8ff0bc21-ea00-46d0-be53-c274054cbc6c" />
+
+After you have selected the cache, its background should turn white.
+
+<img width="224" height="93" alt="searching-for-bundles2" src="https://github.com/user-attachments/assets/10bbc65b-5fc5-472e-9146-420bc8aa04fa" />
+
+Now follow the guideline and enter your keywords (and exclude keywords, if any). After you are done, click 'Search'.
+
+<img width="225" height="223" alt="searching-for-bundles3" src="https://github.com/user-attachments/assets/21b094fc-ab86-4529-b896-ec532ab6b119" />
+
+If any match result is found, it will display them.
+
+<img width="700" alt="searching-for-bundles4" src="https://github.com/user-attachments/assets/73093a6d-e74c-4bd9-9125-3a70de75f979" />
 
 
 <br>
