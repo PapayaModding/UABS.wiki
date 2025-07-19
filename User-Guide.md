@@ -25,8 +25,10 @@ Welcome to the **UABS User Guide**. This guide walks you through how to use the 
 <a name="getting-started"></a>
 ## 🟢 Getting Started
 
-1. Download the latest release from the [Releases](https://github.com/Kolyn090/UABS/releases) page.
+1. Download the any release from the [Releases](https://github.com/Kolyn090/UABS/releases) page.
 2. Launch the standalone `.exe` or open the Unity project if you're using the dev version.
+
+
 <img width="700" alt="getting-started1" src="https://github.com/user-attachments/assets/7f216209-d70f-4537-905f-6f942ab395de" />
 
 
@@ -83,7 +85,7 @@ Select the game data folder.
 
 <img width="229"  alt="building-manual-cache2" src="https://github.com/user-attachments/assets/09bfc403-bd2f-46cd-8cb1-1433c2e5e6cc" />
 
-After chose the game data folder, create a new folder under 'UABS_Cache' (by you) and select it. I recommend you to name the folder like so: [GAME]-[VERSION]. For example, if you game is called "OWL" and version is "2.11.0.2", do:
+After choose the game data folder, create a new folder under 'UABS_Cache' (by you) and select it. I recommend you to name the folder like so: [GAME]-[VERSION]. For example, if you game is called "OWL" and version is "2.11.0.2", do:
 
 <img width="742" alt="building-manual-cache3" src="https://github.com/user-attachments/assets/67f7d0cf-ab87-4cd7-a208-1da72e968add" />
 
