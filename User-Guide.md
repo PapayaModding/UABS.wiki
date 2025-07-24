@@ -1,5 +1,8 @@
 Tutorial version [v1.0.3-Beta](https://github.com/Kolyn090/UABS/releases/tag/v1.0.3-beta).
 
+⛳ Note: I have renamed manual cache to user package after v1.0.3-Beta. If you are working with another version you should refer 'Cache' as
+'Package'. 
+
 # 📘 User Guide
 
 Welcome to the **UABS User Guide**. This guide walks you through how to use the tool—from launching it for the first time to performing advanced tasks.
